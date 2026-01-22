@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE TIMES OF INDIA</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <style>
+        body {
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: url('background.jpg') no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        * {
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+            color: black;
+        }
+
+        .Remember-forgot a {
+            color: black;
+            text-decoration: none;
+        }
+
+        .Remember-forgot a:hover {
+            text-decoration: underline;
+        }
+    </style>
+
+    <!-- NAVIGATION BAR -->
+    
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <img src="logo.png.png" alt="logo">
+            </div>
+            <div class="nav-elements">
+                <a href="home.html" style="background: transparent;"><i class='bx bx-user-circle' style="font-size: 40px; color: #A03232;"></i></a>
+            </div>
+        </div>
+    </header>
+    <!-- login page -->
+    <section class="home">
+    <div class="container">
+        <div class="wrapper">
+            <form action="general.html">
+                <h1>Login</h1>
+                <div class="input-box">
+                    <input type="text" placeholder="username" id="username" required onfocus="f1()" onblur="b1()">
+                    <i class='bx bx-user'></i><br>
+                </div>
+                <div class="input-box">
+
+                    <input type="password" placeholder="password" id="password" onfocus="f1()" onblur="b1()" required>
+                    <i class='bx bx-lock-alt'></i><br>
+                </div>
+                <div class="Remember-forgot">
+                    <label for=""><input type="checkbox">Remember me</label>
+                    <a href="#" style="background:transparent;">forgot password?</a>
+                </div>
+                <button type="submit" class="btn">Login</button>
+            </form>
+        </div>
+    </div>
+</section>
+</body>
+
+</html>
